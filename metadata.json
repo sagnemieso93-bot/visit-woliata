@@ -1,0 +1,6 @@
+{
+  "name": "Visit Wolaita",
+  "description": "Discover the breathtaking beauty, rich culture, natural wonders, top attractions, and premium hotel accommodations of Wolaita region, Ethiopia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
